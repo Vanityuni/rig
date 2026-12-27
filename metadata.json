@@ -1,0 +1,6 @@
+{
+  "name": "City of Clashes",
+  "description": "A Project Moon-inspired autonomous City simulation featuring living NPCs, Offices, Syndicates, interior exploration, coin-based clashes, criminal plots, and Hana Association trials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
